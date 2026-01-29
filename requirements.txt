@@ -1,0 +1,8 @@
+```txt
+pandas
+numpy
+scikit-learn
+nltk
+matplotlib
+seaborn
+openpyxl
